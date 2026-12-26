@@ -42,6 +42,17 @@ voice-library/
 | `refs/memo-voice/` | `/media/gondrong/DATA/Unduhan/Telegram Desktop/10-16-2026 11.26.m4a` (voice memo, 19 min) | 18 m 48 s | Indonesian | unknown gender (meeting-style talk about app modules, PM role, startup teams; mentions "Budina", "Nuno") | Continuous flowing speech; good for cloning | `clip_01..03.wav` (60-150 s windows) = clean reference windows |
 | `refs/ugm-female/` | `/media/gondrong/DATA/Unduhan/Gadjah Mada University 5.m4a` (same UGM event, take 5) | 20 s | Indonesian | Female (verified: Gondrong listened 2026-12-26; single-speaker pattern — every line addresses "Pak", consistent with one female MC/host) | Fragmented short utterances (1-3 s per segment, whisper transcript timestamps); cleaned 2026-12-26 (highpass 80 Hz + afftdn denoise + loudnorm -16 LUFS) -> `ugm_take5_cleaned.wav` | candidate female reference — window cut pending Gondrong's listen of cleaned version |
 
+## Cleaned versions (2026-12-26)
+
+All source `.m4a` recordings were cleaned (read-only pass; originals in
+`/media/gondrong/DATA/Unduhan/` untouched — verified by size) with the same
+pipeline: `highpass=f=80, afftdn=nf=-35, lowpass=f=7600, loudnorm=I=-16:TP=-1.5`
+-> 24 kHz mono WAV. Durations verified identical to originals.
+
+- `refs/ugm-male/ugm_take_{1,2,3,4}_cleaned.wav`
+- `refs/ugm-female/ugm_take5_cleaned.wav`
+- `refs/memo-voice/memo_full_cleaned.wav`
+
 ## Known gaps
 
 - No verified female voice yet (needed for female characters). Sources to try:
