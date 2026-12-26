@@ -1,0 +1,2 @@
+untuk apa sebetulnya modul itu dibuat untuk kalau misalnya ke depannya akan ada maintenance dari aplikasi itu kayak gitu itu fungsinya modul kenapa setiap setiap tim aplikasi memiliki modul jadi kayak gitu itu fungsinya modul tapi budina melihat situasi, situasi karyawan yang sekarang kok nggak ini, nggak apa namanya peluar masuk lah anak-anak aplikasi kan skrim bahwa peluar masuk
+kelihatan modul itu cepat selesai dulu jadi nanti sekalipun ke luar masuk aplikasi tetap berjalan mereka berpacu pada modul tersebut gitu sebenarnya
