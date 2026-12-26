@@ -53,6 +53,18 @@ pipeline: `highpass=f=80, afftdn=nf=-35, lowpass=f=7600, loudnorm=I=-16:TP=-1.5`
 - `refs/ugm-female/ugm_take5_cleaned.wav`
 - `refs/memo-voice/memo_full_cleaned.wav`
 
+## Original m4a masters (2026-12-26)
+
+Small source `.m4a` originals are stored alongside their cleaned versions
+(Gondrong's rule: include in git when not heavy; the 19-minute memo m4a
+(~18 MB) is excluded — only its cleaned WAV is kept):
+
+- `refs/ugm-male/Gadjah Mada University.m4a` (+ takes 2, 3, 4) — total ~2.6 MB
+- `refs/ugm-female/Gadjah Mada University 5.m4a` — 165 KB (the 19 s take)
+
+These are verbatim copies (byte size verified against `Unduhan/`); the files
+in `Unduhan/` remain the laptop-side masters.
+
 ## Known gaps
 
 - No verified female voice yet (needed for female characters). Sources to try:
